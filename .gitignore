@@ -1,0 +1,20 @@
+# Generated reports contain personal system information
+DriverReport_*.html
+DriverReport_*.json
+SystemInfo_*.json
+
+# Editors / OS
+.vscode/
+*.swp
+Thumbs.db
+
+# AI assistant files
+docs/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.aider*
+.github/copilot-instructions.md
