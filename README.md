@@ -25,10 +25,13 @@ The report puts every item in one table, with a status (*Update recommended*, *C
 
 ## Usage
 
-1. Download or clone this repo.
-2. If you downloaded a ZIP, unblock the files first. Windows blocks scripts downloaded from the internet:
+1. Download the latest `DriverCheck-*.zip` from the
+   [Releases page](https://github.com/TimurKambarov/DriverCheck/releases/latest).
+2. Unblock the ZIP before extracting it, because Windows blocks scripts downloaded from the internet:
+   right-click the ZIP, choose **Properties**, tick **Unblock**, click **OK**. Then extract it to a folder.
+   Or, if you already extracted it, run this in that folder:
    ```powershell
-   Get-ChildItem -Path .\DriverCheck -Recurse | Unblock-File
+   Get-ChildItem -Path . -Recurse | Unblock-File
    ```
 3. Double-click `Run-DriverCheck.cmd`, or run:
    ```powershell
@@ -36,6 +39,8 @@ The report puts every item in one table, with a status (*Update recommended*, *C
    ```
 
 The report `DriverReport_<date>.html` is saved next to the script and opens automatically.
+
+Prefer the source? You can also clone this repo and run the script from there.
 
 ### Options
 
